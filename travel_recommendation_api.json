@@ -1,0 +1,44 @@
+[
+  {
+    "name": "Goa Beach",
+    "type": "beach",
+    "country": "India",
+    "imageUrl": "images/goa.svg",
+    "description": "Sandy beaches, water sports and vibrant nightlife."
+  },
+  {
+    "name": "Radhanagar Beach",
+    "type": "beach",
+    "country": "India",
+    "imageUrl": "images/radhanagar.svg",
+    "description": "Blue waters and one of Asia's most beautiful beaches."
+  },
+  {
+    "name": "Angkor Wat",
+    "type": "temple",
+    "country": "Cambodia",
+    "imageUrl": "images/angkor.svg",
+    "description": "Largest religious monument in the world, stunning architecture."
+  },
+  {
+    "name": "Meenakshi Temple",
+    "type": "temple",
+    "country": "India",
+    "imageUrl": "images/meenakshi.svg",
+    "description": "Historic Hindu temple with colorful gopurams."
+  },
+  {
+    "name": "Paris",
+    "type": "country",
+    "country": "France",
+    "imageUrl": "images/paris.svg",
+    "description": "The City of Lights \u2014 culture, art and beautiful streets."
+  },
+  {
+    "name": "Tokyo",
+    "type": "country",
+    "country": "Japan",
+    "imageUrl": "images/tokyo.svg",
+    "description": "A blend of modern life and traditional temples."
+  }
+]
